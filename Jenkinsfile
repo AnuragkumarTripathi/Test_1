@@ -16,7 +16,7 @@ pipeline {
 
     stage('Push image') {
       steps {
-        withCredentials([usernamePassword(credentialsId: 'first_deployment',
+        withCredentials([usernamePassword(credentialsId: 'my-app',
                          usernameVariable: 'DH_USER',
                          passwordVariable: 'DH_PASS')]) {
           sh 'echo $DH_PASS | docker login -u $DH_USER --password-stdin'
