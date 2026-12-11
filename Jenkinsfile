@@ -16,10 +16,10 @@ pipeline {
 
     stage('Push image') {
       steps {
-        withCredentials([usernamePassword(credentialsId: 'my-app',
-                         usernameVariable: 'anurag606',
-                         passwordVariable: 'Sunrise.1234')]) {
-          sh 'echo $DH_PASS | docker login -u $anurag606 --Sunrise.1234'
+        withCredentials([usernamePassword(credentialsId: 'dockerhub',
+                         usernameVariable: 'DH_USER',
+                         passwordVariable: 'DH_PASS')]) {
+          sh 'echo $DH_PASS | docker login -u $DH_USER --password-stdin'
           sh 'docker push $IMAGE:$BUILD_NUMBER'
         }
       }
