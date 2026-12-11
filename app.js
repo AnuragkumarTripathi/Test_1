@@ -5,7 +5,7 @@ const app = express();
 app.get('/', (req, res) => {
   res.send(`
     <h1>First deployment throw CICD </h1>
-    <p>how are you</p>
+    <p>update coode 1</p>
   `);
 });
 
