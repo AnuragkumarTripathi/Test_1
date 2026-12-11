@@ -4,7 +4,7 @@ const app = express();
 
 app.get('/', (req, res) => {
   res.send(`
-    <h1>Hello there deployement test 12345 </h1>
+    <h1>First deployment throw CICD </h1>
     <p>how are you</p>
   `);
 });
