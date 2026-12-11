@@ -9,19 +9,21 @@ spec:
       app: my-app
       tier: backend
   template:
-     metadata:
-       labels:
-         app: my-app
-         tier: backend
-     spec:
+    metadata:
+      labels:
+        app: my-app
+        tier: backend
+    spec:
       containers:
-      - name: my-app
-         image: anurag606/kub-first-app:0
-         imagePullPolicy: Never
+        - name: my-app
+          image: anurag606/kub-first-app:1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8081
           livenessProbe:
             httpGet:
               path: /
-              port: 8080
+              port: 8081
             initialDelaySeconds: 10
             periodSeconds: 5
             failureThreshold: 3
