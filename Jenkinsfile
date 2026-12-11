@@ -19,7 +19,7 @@ pipeline {
         withCredentials([usernamePassword(credentialsId: 'my-app',
                          usernameVariable: 'anurag606',
                          passwordVariable: 'Sunrise.1234')]) {
-          sh 'echo $DH_PASS | docker login -u $DH_USER --password-stdin'
+          sh 'echo $DH_PASS | docker login -u $anurag606 --Sunrise.1234'
           sh 'docker push $IMAGE:$BUILD_NUMBER'
         }
       }
