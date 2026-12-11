@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: anurag606/kub-first-app:1
+          image: anurag606/kub-first-app:IMAGE_TAG
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081
